@@ -6,6 +6,8 @@
 
 [查看项目的原版印刷海报](docs/陪它遛弯-印刷.pdf)
 
+[产品需求与验收条件](docs/PRD.md) · [现场开发待办](docs/TODO.md)
+
 ## 系统组成
 
 | 设备 | 职责 |
@@ -19,17 +21,21 @@
 
 ## 调试连接
 
-S100 的 `eth0` 通过网线直连 G1 的 RJ45 接口，在 `192.168.123.0/24` 网段接收 DDS。电脑通过独立调试网访问 S100。电脑需要同时上网时，可以让原来的 Wi-Fi 承担互联网流量，并用以太网接调试路由器的 LAN 口。
+S100 的 `eth0` 通过机载网线直连 G1 的 RJ45 接口，在 `192.168.123.0/24` 网段接收 DDS。S100 通过 `wlan0` 加入调试网，地址为 `192.168.77.10/24`。电脑保留原来的上网 Wi-Fi，并用以太网接调试路由器的 LAN 口。
 
 [调试接线图（PDF）](docs/network/g1-dual-network.pdf) · [TikZ 源文件](docs/network/g1-dual-network.tex)
 
-在 S100 上可以用设备环境中的只读工具检查 G1 状态：
+登录 S100 后，可以读取 G1 状态或取一帧头部相机的彩色图。
 
 ~~~bash
+ssh sunrise@192.168.77.10
 ~/g1/g1-status
+~/g1/g1-head-frame ~/g1/head.jpg
 ~~~
 
-ROS 2 Humble 环境使用 CycloneDDS 和宇树消息类型。加载设备环境后，可以检查 `/lowstate` 是否收到真机数据：
+头部取图通过宇树原厂视频服务获取 1920×1080 JPEG。此接口返回彩色帧，深度与配准需要单独的采集链路。
+
+ROS 2 Humble 环境使用 CycloneDDS 和宇树消息类型。加载设备环境后，可以检查 `/lowstate` 是否收到真机数据。
 
 ~~~bash
 source ~/g1/ros-env.sh
@@ -37,3 +43,12 @@ ros2 topic echo /lowstate unitree_hg/msg/LowState --once --field tick --qos-reli
 ~~~
 
 设备端环境依赖 [Unitree SDK2 Python](https://github.com/unitreerobotics/unitree_sdk2_python) 和 [Unitree ROS 2](https://github.com/unitreerobotics/unitree_ros2)。
+
+## 仓库结构
+
+| 路径 | 内容 |
+| --- | --- |
+| `src/` | 项目的 ROS 2 工作区源码目录 |
+| `s100/g1/` | 部署在 S100 的 `~/g1/` 下的状态读取、原厂相机取帧、录包脚本和 DDS 配置 |
+| `s100/kt_walk_demo/` | 外接相机采集、ArUco 方位与 MID-360 检查工具 |
+| `docs/` | 印刷海报、接线、产品需求和现场待办 |

@@ -1,0 +1,5 @@
+/lowstate:
+  history: keep_last
+  depth: 100
+  reliability: best_effort
+  durability: volatile

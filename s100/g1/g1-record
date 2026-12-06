@@ -1,0 +1,27 @@
+#!/usr/bin/env bash
+set -e
+record_root="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+if [[ "${1:-}" == "--help" ]]; then
+    printf 'Usage: %s [/topic ...]\n' "$0"
+    printf 'Records /lowstate by default. Press Ctrl+C to finish the MCAP recording.\n'
+    exit 0
+fi
+if (( $# == 0 )); then
+    set -- /lowstate
+fi
+for topic in "$@"; do
+    if [[ "$topic" != /* ]]; then
+        printf 'Expected an absolute ROS topic name, received %s.\n' "$topic" >&2
+        exit 2
+    fi
+done
+
+source "$record_root/ros-env.sh"
+if [[ -n "${G1_CYCLONEDDS_URI:-}" ]]; then
+    export CYCLONEDDS_URI="$G1_CYCLONEDDS_URI"
+fi
+bag_root="${G1_BAG_DIR:-$record_root/bags}"
+mkdir -p -- "$bag_root"
+bag_path="$bag_root/g1-$(date +%Y%m%d-%H%M%S)-$$"
+exec ros2 bag record -s mcap -o "$bag_path" \
+    --qos-profile-overrides-path "$record_root/config/rosbag-qos.yaml" "$@"

@@ -1,0 +1,4 @@
+#!/usr/bin/env bash
+set -e
+g1_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+exec "$g1_dir/g1-python" "$g1_dir/tools/g1_status.py" "$@"

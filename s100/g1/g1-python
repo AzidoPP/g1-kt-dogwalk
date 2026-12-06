@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+set -e
+g1_dir="$(cd -- "$(dirname -- "${BASH_SOURCE[0]}")" && pwd)"
+export CYCLONEDDS_HOME="$g1_dir/cyclonedds-0.10.2"
+export LD_LIBRARY_PATH="$CYCLONEDDS_HOME/lib${LD_LIBRARY_PATH:+:$LD_LIBRARY_PATH}"
+exec "$g1_dir/.venv/bin/python" "$@"
