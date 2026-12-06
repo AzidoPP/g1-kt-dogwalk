@@ -23,7 +23,7 @@
 
 S100 的 `eth0` 通过机载网线直连 G1 的 RJ45 接口，在 `192.168.123.0/24` 网段接收 DDS。S100 通过 `wlan0` 加入调试网，地址为 `192.168.77.10/24`。电脑保留原来的上网 Wi-Fi，并用以太网接调试路由器的 LAN 口。
 
-[调试接线图（PDF）](docs/network/g1-dual-network.pdf) · [TikZ 源文件](docs/network/g1-dual-network.tex)
+[队友接入说明](docs/network/access.md) · [调试接线图（PDF）](docs/network/g1-dual-network.pdf) · [TikZ 源文件](docs/network/g1-dual-network.tex)
 
 登录 S100 后，可以读取 G1 状态或取一帧头部相机的彩色图。
 
