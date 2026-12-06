@@ -1,0 +1,108 @@
+\documentclass[tikz,border=0pt]{standalone}
+\usepackage{fontspec}
+\usepackage{xeCJK}
+\setmainfont{Segoe UI}
+\setmonofont{Consolas}
+\setCJKmainfont{Microsoft YaHei}
+\setCJKmonofont{Microsoft YaHei}
+
+\definecolor{paper}{HTML}{F7F9FC}
+\definecolor{ink}{HTML}{152738}
+\definecolor{secondary}{HTML}{40566C}
+\definecolor{edge}{HTML}{D5DFEA}
+\definecolor{desk}{HTML}{EDF4FB}
+\definecolor{onboard}{HTML}{ECF6F3}
+\definecolor{internet}{HTML}{235B98}
+\definecolor{admin}{HTML}{087566}
+\definecolor{dds}{HTML}{384887}
+
+\tikzset{
+  box/.style={draw=edge,fill=white,rounded corners=8pt,line width=0.8pt},
+  area/.style={draw=edge,rounded corners=12pt,line width=0.9pt},
+  port/.style={circle,fill=white,draw=#1,line width=1.3pt,inner sep=0pt,minimum size=6pt},
+  link/.style={line width=1.55pt,line cap=round},
+  radio/.style={link,dash pattern=on 4.2pt off 3.0pt},
+  title/.style={anchor=west,inner sep=0pt,font=\fontsize{29}{36}\selectfont\bfseries,text=ink},
+  heading/.style={anchor=west,inner sep=0pt,font=\fontsize{16}{20}\selectfont\bfseries,text=ink},
+  label/.style={anchor=west,inner sep=0pt,font=\fontsize{12}{15}\selectfont\bfseries,text=ink},
+  text body/.style={anchor=west,inner sep=0pt,font=\fontsize{11}{14}\selectfont,text=secondary},
+  link text/.style={inner sep=0pt,font=\fontsize{10.5}{13}\selectfont\bfseries}
+}
+
+\begin{document}
+\begin{tikzpicture}[x=1cm,y=1cm]
+  \path[use as bounding box] (0,0) rectangle (32,15.5);
+  \fill[paper] (0,0) rectangle (32,15.5);
+  \fill[internet] (1.00,14.77) rectangle (1.14,13.20);
+  \node[title] at (1.53,14.25) {电脑同时上网与无线调试 G1};
+  \node[text body,font=\fontsize{13}{16}\selectfont] at (1.56,13.34)
+    {电脑的 Wi-Fi 上网，以太网接小米 4C。机器人上的 S100 无线接入 4C。};
+
+  \path[area,fill=desk] (1.00,4.88) rectangle (15.88,12.17);
+  \path[area,fill=onboard] (16.89,4.88) rectangle (31.00,12.17);
+  \node[label,text=internet] at (1.52,11.61) {电脑侧};
+  \node[label,text=admin] at (17.38,11.61) {固定在 G1 机身上};
+
+  \path[box] (1.52,9.35) rectangle (7.36,11.02);
+  \node[heading] at (1.86,10.48) {可上网的 Wi-Fi};
+  \node[text body] at (1.86,9.81) {路由器或手机热点};
+  \node[label] at (9.51,10.48) {4C 放在电脑旁};
+  \node[text body] at (9.51,9.81) {电脑的网线留在地面};
+  \node[label] at (17.43,10.48) {决策程序在 S100 本机运行};
+  \node[text body] at (17.43,9.81) {SSH 和监看走 Wi-Fi，G1 数据走 \texttt{eth0} 的有线链路。};
+
+  \path[box] (1.52,5.49) rectangle (7.36,8.56);
+  \path[box] (9.48,5.49) rectangle (15.35,8.56);
+  \path[box] (17.42,5.49) rectangle (23.34,8.56);
+  \path[box] (25.48,5.49) rectangle (30.47,8.56);
+  \foreach \left/\right in {1.52/7.36,9.48/15.35,17.42/23.34,25.48/30.47}
+    \draw[edge,line width=0.6pt] (\left,7.67) -- (\right,7.67);
+
+  \node[heading] at (1.86,8.11) {Windows 电脑};
+  \node[label,text=admin] at (1.86,7.14) {以太网};
+  \node[text body] at (1.86,6.59) {\texttt{192.168.77.2/24}};
+  \node[text body] at (1.86,6.00) {默认网关、DNS 留空};
+
+  \node[heading] at (9.82,8.11) {小米路由器 4C};
+  \node[label,text=admin] at (9.82,7.14) {任一 LAN 口};
+  \node[text body] at (9.82,6.59) {\texttt{192.168.77.1/24}};
+  \node[text body] at (9.82,6.00) {\texttt{Internet/WAN} 留空};
+  \node[label,anchor=east,text=admin] at (15.04,6.89) {主 Wi-Fi};
+
+  \node[heading] at (17.76,8.11) {RDK S100};
+  \node[label,text=admin] at (17.76,6.89) {无线网卡};
+  \node[text body] at (17.76,6.33) {\texttt{192.168.77.10/24}};
+  \node[label,anchor=east,text=dds] at (23.00,7.18) {\texttt{eth0}};
+  \node[text body,anchor=east] at (23.00,5.92) {\texttt{192.168.123.200/24}};
+
+  \node[heading] at (25.82,8.11) {宇树 G1};
+  \node[label,text=dds] at (25.82,7.18) {RJ45 网口};
+  \node[text body] at (25.82,6.60) {运控机 \texttt{192.168.123.161}};
+  \node[text body] at (25.82,6.00) {有线 DDS};
+
+  \draw[radio,internet] (4.44,9.35) -- (4.44,8.56);
+  \node[link text,text=internet,anchor=west] at (4.68,8.95) {Wi-Fi 上网};
+  \draw[link,admin] (7.36,7.14) -- (9.48,7.14);
+  \node[link text,text=admin] at (8.42,7.55) {网线};
+  \draw[radio,admin] (15.35,6.89) -- (17.42,6.89);
+  \node[link text,text=admin] at (16.39,7.31) {2.4 GHz};
+  \draw[link,dds] (23.34,7.18) -- (25.48,7.18);
+  \node[link text,text=dds] at (24.41,7.60) {网线};
+
+  \foreach \x/\y in {7.36/7.14,9.48/7.14}
+    \node[port=admin] at (\x,\y) {};
+  \foreach \x/\y in {23.34/7.18,25.48/7.18}
+    \node[port=dds] at (\x,\y) {};
+
+  \node[text body,text=internet] at (1.55,0.87) {实线是网线，虚线是 Wi-Fi。};
+  \path[box] (1.00,1.55) rectangle (31.00,4.13);
+  \draw[edge] (11.65,2.12) -- (11.65,3.59);
+  \draw[edge] (21.47,2.12) -- (21.47,3.59);
+  \node[label] at (1.56,3.49) {保留电脑的互联网};
+  \node[text body] at (1.56,2.65) {互联网默认网关走电脑原来的上网网络};
+  \node[label] at (12.22,3.49) {电脑登录 S100};
+  \node[text body] at (12.22,2.65) {\texttt{ssh sunrise@192.168.77.10}};
+  \node[label] at (22.04,3.49) {登录后只读检查 DDS};
+  \node[text body] at (22.04,2.65) {\texttt{\char126/g1/g1-status}};
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,39 @@
+# 陪它遛弯
+
+**PlusPlus · DDC 2026 地瓜机器人开发者大会黑客松**
+
+让宇树 G1 学会陪伴散步。实验中，由人遥控 TianRacer KT 模拟小狗突然停下、跑远或转向。G1 通过感知判断它的位置和周围障碍，为等待、跟随和停止提供依据。
+
+[查看项目的原版印刷海报](docs/陪它遛弯-印刷.pdf)
+
+## 系统组成
+
+| 设备 | 职责 |
+| --- | --- |
+| 宇树 G1 | 提供关节、IMU 和头部传感器数据，作为随行平台 |
+| 地瓜 RDK S100 | 机载计算平台，用于运行感知与行为决策程序 |
+| TianRacer KT | 由现场人员遥控，作为可控的跟随目标 |
+| 调试电脑 | 通过 SSH 访问 S100，并承担开发、训练和数据回放 |
+
+感知方案使用视觉检测定位 KT，并结合深度数据估计距离和方向。激光雷达提供障碍信息。随行策略根据目标距离、方向和路径可用性判断等待、跟随或停止。
+
+## 调试连接
+
+S100 的 `eth0` 通过网线直连 G1 的 RJ45 接口，在 `192.168.123.0/24` 网段接收 DDS。电脑通过独立调试网访问 S100。电脑需要同时上网时，可以让原来的 Wi-Fi 承担互联网流量，并用以太网接调试路由器的 LAN 口。
+
+[调试接线图（PDF）](docs/network/g1-dual-network.pdf) · [TikZ 源文件](docs/network/g1-dual-network.tex)
+
+在 S100 上可以用设备环境中的只读工具检查 G1 状态：
+
+~~~bash
+~/g1/g1-status
+~~~
+
+ROS 2 Humble 环境使用 CycloneDDS 和宇树消息类型。加载设备环境后，可以检查 `/lowstate` 是否收到真机数据：
+
+~~~bash
+source ~/g1/ros-env.sh
+ros2 topic echo /lowstate unitree_hg/msg/LowState --once --field tick --qos-reliability best_effort
+~~~
+
+设备端环境依赖 [Unitree SDK2 Python](https://github.com/unitreerobotics/unitree_sdk2_python) 和 [Unitree ROS 2](https://github.com/unitreerobotics/unitree_ros2)。
