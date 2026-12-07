@@ -1,0 +1,156 @@
+{
+  "sniff_then_dash": {
+    "seed": 20261307,
+    "split": "demo",
+    "description": "① 闻嗅后冲远：慢走→停嗅→自然再起步→突然加速跑远→回摆",
+    "file": "sniff_then_dash.json",
+    "duration": 45.0
+  },
+  "edge_cross": {
+    "seed": 20261308,
+    "split": "demo",
+    "description": "② 贴边横穿：左右连续横穿视场边缘，逼 G1 先转向",
+    "file": "edge_cross.json",
+    "duration": 45.0
+  },
+  "occlusion_return": {
+    "seed": 20261309,
+    "split": "demo",
+    "description": "③ 遮挡后回来：穿过软障碍形成短时遮挡，再从原侧返回",
+    "file": "occlusion_return.json",
+    "duration": 45.0
+  },
+  "mat_approach": {
+    "seed": 20261310,
+    "split": "demo",
+    "description": "④ 靠近地垫：进入禁入区缓冲区触发召回，车手驶离后恢复",
+    "file": "mat_approach.json",
+    "duration": 45.0
+  },
+  "train_0101": {
+    "seed": 101,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0101.json",
+    "duration": 45.0
+  },
+  "train_0102": {
+    "seed": 102,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0102.json",
+    "duration": 45.0
+  },
+  "train_0103": {
+    "seed": 103,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0103.json",
+    "duration": 45.0
+  },
+  "train_0104": {
+    "seed": 104,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0104.json",
+    "duration": 45.0
+  },
+  "train_0105": {
+    "seed": 105,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0105.json",
+    "duration": 45.0
+  },
+  "train_0106": {
+    "seed": 106,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0106.json",
+    "duration": 45.0
+  },
+  "train_0107": {
+    "seed": 107,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0107.json",
+    "duration": 45.0
+  },
+  "train_0108": {
+    "seed": 108,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0108.json",
+    "duration": 45.0
+  },
+  "train_0109": {
+    "seed": 109,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0109.json",
+    "duration": 45.0
+  },
+  "train_0110": {
+    "seed": 110,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0110.json",
+    "duration": 45.0
+  },
+  "train_0111": {
+    "seed": 111,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0111.json",
+    "duration": 45.0
+  },
+  "train_0112": {
+    "seed": 112,
+    "split": "train",
+    "description": "训练用随机车手轨迹",
+    "file": "train_0112.json",
+    "duration": 45.0
+  },
+  "holdout_0901": {
+    "seed": 901,
+    "split": "holdout",
+    "description": "留出评估轨迹（训练未见过）",
+    "file": "holdout_0901.json",
+    "duration": 45.0
+  },
+  "holdout_0902": {
+    "seed": 902,
+    "split": "holdout",
+    "description": "留出评估轨迹（训练未见过）",
+    "file": "holdout_0902.json",
+    "duration": 45.0
+  },
+  "holdout_0903": {
+    "seed": 903,
+    "split": "holdout",
+    "description": "留出评估轨迹（训练未见过）",
+    "file": "holdout_0903.json",
+    "duration": 45.0
+  },
+  "holdout_0904": {
+    "seed": 904,
+    "split": "holdout",
+    "description": "留出评估轨迹（训练未见过）",
+    "file": "holdout_0904.json",
+    "duration": 45.0
+  },
+  "holdout_0905": {
+    "seed": 905,
+    "split": "holdout",
+    "description": "留出评估轨迹（训练未见过）",
+    "file": "holdout_0905.json",
+    "duration": 45.0
+  },
+  "holdout_0906": {
+    "seed": 906,
+    "split": "holdout",
+    "description": "留出评估轨迹（训练未见过）",
+    "file": "holdout_0906.json",
+    "duration": 45.0
+  }
+}
