@@ -51,4 +51,21 @@ ros2 topic echo /lowstate unitree_hg/msg/LowState --once --field tick --qos-reli
 | `src/` | 项目的 ROS 2 工作区源码目录 |
 | `s100/g1/` | 部署在 S100 的 `~/g1/` 下的状态读取、原厂相机取帧、录包脚本和 DDS 配置 |
 | `s100/kt_walk_demo/` | 外接相机采集、ArUco 方位与 MID-360 检查工具 |
+| `gui/` | 浏览器观测台、相机输入与 KT 数据标注 |
 | `docs/` | 印刷海报、接线、产品需求和现场待办 |
+
+## 观测台与 KT 数据采集
+
+电脑接入调试网后，在项目目录用 PowerShell 启动观测台。
+
+~~~powershell
+.\gui\Start-S100.ps1
+~~~
+
+打开 http://192.168.77.10:8765 查看 G1 头部彩色图、雷达点云和 ROS 遥测。脚本把当前提交同步到 S100 上独立的 Git 工作树，采集的数据统一写到 `~/workspaces/g1-kt-dogwalk/data/kt/`。使用外侧有线维护口时加 `-Address 192.168.127.10` 并更换浏览器地址。需要场边相机时加 `-Usb`。
+
+默认彩色图使用原厂 DDS 视频服务。需要对齐深度时加 `-HeadCamera`，它会用 G1 开发机上的 g++ 和 librealsense2 构建采集程序，随后通过 SSH 接收彩色和深度帧。
+
+点「冻结标注」，沿 KT 车身拖框，然后点「保存样本」。也可以勾选「空场负样本」。保存内容包括 JPEG、YOLO 标签和来源信息。每次启动生成独立场次，划分训练和测试数据时按场次留出。
+
+可在电脑上用已采集的样本回放。安装 NumPy 和 OpenCV 后运行 `python gui/server.py --replay ..`，打开 http://127.0.0.1:8765。

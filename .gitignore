@@ -21,3 +21,5 @@ bags/
 *.nmconnection
 known_hosts
 authorized_keys
+/data/
+/runs/
