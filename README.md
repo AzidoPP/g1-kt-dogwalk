@@ -82,9 +82,26 @@ python gui/server.py --label-video 'D:/captures/kt-run-01.mp4' --sample-fps 2
 
 ~~~powershell
 $py = '.\.venv\Scripts\python.exe'
+$runs = (Resolve-Path runs).Path
 & $py vision/kt_yolo.py prepare --train 'data/kt/video/训练场次目录名' --val 'data/kt/video/验证场次目录名' --output data/kt/dataset-v1
-.\.venv\Scripts\yolo.exe detect train 'model=runs/yolo11n.pt' 'data=data/kt/dataset-v1/data.yaml' epochs=15 imgsz=640 batch=8 device=0 workers=0 amp=False 'project=runs' 'name=kt-v1'
+.\.venv\Scripts\yolo.exe detect train 'model=runs/yolo11n.pt' 'data=data/kt/dataset-v1/data.yaml' epochs=15 imgsz=640 batch=8 device=0 workers=0 amp=False "project=$runs" 'name=kt-v1'
 & $py vision/kt_yolo.py preview --weights runs/kt-v1/weights/best.pt --video 'D:/captures/kt-demo.mp4' --output runs/kt-demo-boxes.mp4
 ~~~
 
 预览输出检测框、分数、接近画面边缘的方向和无检测帧，逐帧结果写入同名 JSONL。边缘预警使用画面四周 15% 的区域。它用于复看识别与出画时机，角度和距离仍需用真机画面标定。
+
+## G1 原地朝向 KT 演示
+
+已有 YOLO 检测录像和 JSONL 后，可以生成带框及动作说明的视频，同时保存每帧的高层速度意图。左转的 `vyaw` 为正，右转为负，前进和侧移速度设为零。
+
+~~~powershell
+python vision/kt_turn_demo.py replay --video 'video/video(6).mp4' --detections runs/kt-v1-video6-boxes.jsonl --output runs/kt-v1-turn-review.mp4
+~~~
+
+先按上文启动 S100 观测台。在普通 PC 终端用 4070 运行实时识别和动作预览。按 Q 或 Esc 退出。
+
+~~~powershell
+.\.venv\Scripts\python.exe vision/kt_turn_demo.py live --viewer http://192.168.77.10:8765 --weights runs/detect/runs/kt-v1/weights/best.pt
+~~~
+
+实时预览默认只显示和打印指令。确认 G1 起身、站稳、手动接管和一次短转身都成功，并已读到完成转身时的 FSM 后，才在空场为上述命令追加 `--g1-ssh sunrise@192.168.77.10 --fsm 已验证的FSM数字`。控制段依赖 S100 的 `~/g1/g1-python` 和 G1 高层 SDK。终端输入 `TURN` 放行一次最多 20 秒的演示。策略发短时原地转向脉冲，画面丢失、过期、车贴近画面下沿或进入中心时输出零速度意图，控制段核对 FSM，退出时撤销仍生效的转向。

@@ -208,7 +208,11 @@ class Handler(BaseHTTPRequestHandler):
             with self.server.store.lock:
                 f = self.server.store.frames.get(source)
             if f:
-                return self.reply(200, f.jpeg, 'image/jpeg', {'X-Frame-Id': f.key})
+                return self.reply(200, f.jpeg, 'image/jpeg', {
+                    'X-Frame-Id': f.key, 'X-Frame-Stamp': str(f.stamp),
+                    'X-Viewer-Time': str(time.time()),
+                    'X-Viewer-Mode': 'replay' if self.server.store.offline else 'live',
+                })
         self.reply(404, {'error': '暂无数据'})
 
     def do_POST(self):
