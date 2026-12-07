@@ -90,6 +90,25 @@ $runs = (Resolve-Path runs).Path
 
 预览输出检测框、分数、接近画面边缘的方向和无检测帧，逐帧结果写入同名 JSONL。边缘预警使用画面四周 15% 的区域。它用于复看识别与出画时机，角度和距离仍需用真机画面标定。
 
+## S100 板端识别与深度录屏
+
+现场使用 G1 开发机采集 RealSense 彩色图并对齐深度，S100 通过机载网口接收数据，在 CPU 上用 OpenCV DNN 跑单类别 KT 模型。预览左侧为彩色画面与检测框，右侧为对齐深度。两张浏览器标签页已验证可同时刷新，板端识别框已用一张 KT 样本核对。现场实车检出和距离精度仍待记录。
+
+训练机将单类别权重导出为固定输入的 ONNX，如 `yolo export model=best.pt format=onnx imgsz=320 opset=12 simplify=False`。把模型与 `vision/s100_preview.py` 放到 S100。G1 开发机上编译并运行相机流，下例使用现场安装的 ROS Noetic RealSense 库路径。
+
+~~~bash
+# G1 开发机，仓库根目录
+lib=/opt/ros/noetic/lib/aarch64-linux-gnu
+g++ -O2 -std=c++14 -I/opt/ros/noetic/include gui/g1_rgbd.cpp \
+  -L"$lib" -Wl,-rpath,"$lib" -lrealsense2 -o ~/g1-rgbd-stream
+python3 s100/g1/tools/rgbd_bridge.py
+
+# S100，仓库根目录
+python3 vision/s100_preview.py /path/to/best.onnx --rgbd 192.168.123.164
+~~~
+
+电脑打开 `http://192.168.127.10:8766/`。这套页面用于观察和录屏，现场可用遥控器独立操作。
+
 ## G1 原地朝向 KT 演示
 
 已有 YOLO 检测录像和 JSONL 后，可以生成带框及动作说明的视频，同时保存每帧的高层速度意图。左转的 `vyaw` 为正，右转为负，前进和侧移速度设为零。
