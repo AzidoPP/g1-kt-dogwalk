@@ -1,4 +1,12 @@
 # 现场开发待办
+## 交付状态
+
+- [x] 二维仿真规则策略与 PPO 对比已复跑，见 [报告](../sim/artifacts/reports/comparison.md)。
+- [ ] [完成赛事提交 #2](https://github.com/AzidoPP/g1-kt-dogwalk/issues/2)。当前草稿还缺公开视频链接、路演资料和展示授权。
+- [ ] [验证 G1 转向与接管 #3](https://github.com/AzidoPP/g1-kt-dogwalk/issues/3)。
+- [ ] [验证 S100 推理与测距 #4](https://github.com/AzidoPP/g1-kt-dogwalk/issues/4)。
+- [ ] [改进并复测 PPO #5](https://github.com/AzidoPP/g1-kt-dogwalk/issues/5)。
+
 
 以开工为 H0。每阶段末看实测交付物，两人据此决定下一阶段可联调的范围。
 
