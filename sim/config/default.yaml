@@ -1,0 +1,149 @@
+# =============================================================================
+# G1 遛 TianRacer KT · 二维仿真默认配置
+# -----------------------------------------------------------------------------
+# 标注 [假设] 的参数没有真机实测依据，仅用于本轮离线仿真；训练时按
+# randomization.ranges 做范围随机化，换入实测值时只需改这里。
+# 坐标：x 向右、y 向下为场地平面（渲染用屏幕坐标）；机体 x 向前、y 向左，
+# 正方位向左，与 docs/PRD.md 第 4 节约定一致。
+# =============================================================================
+
+sim:
+  dt: 0.05                 # [假设] 仿真步长 s
+  decision_period: 0.20    # [假设] 策略决策周期 s = 4 * dt
+  episode_seconds: 45.0    # 单回合时长 s（30-60 s 可复现回放）
+  seed: 20261207
+
+field:
+  width: 8.0               # m
+  height: 6.0              # m
+  margin: 0.30             # G1 机体中心距边界的最小距离
+  obstacles:               # 软障碍（可被穿过形成遮挡，但 G1 不能撞）
+    - {type: circle, x: 4.55, y: 4.25, r: 0.42, label: A}
+    - {type: circle, x: 5.30, y: 1.85, r: 0.46, label: B}
+    - {type: rect,   x: 3.30, y: 1.15, w: 1.10, h: 0.42, label: C}
+  mat:                     # 禁入区地垫（野餐区），以中心点 + 尺寸表示
+    x: 6.55
+    y: 3.00
+    w: 1.35
+    h: 1.60
+  mat_buffer: 0.45         # [假设] 召回缓冲区宽度 m
+
+start:
+  g1: {x: 2.10, y: 3.00, yaw: 0.0}
+  kt: {x: 2.95, y: 3.10, heading: 0.0}
+
+kt:
+  v_max: 1.30              # [假设] 车手约定最大外跑速度 m/s
+  v_wander: 0.34           # [假设] 慢走探索
+  v_cross: 0.78            # [假设] 横穿
+  v_dash: 1.22             # [假设] 突然加速跑远
+  v_arc: 0.68              # [假设] 绕身弧线
+  v_mat: 0.55              # [假设] 靠近地垫
+  accel_max: 1.20          # [假设] m/s^2
+  decel_max: 1.80          # [假设] m/s^2
+  turn_rate_max: 1.80      # [假设] rad/s
+  turn_accel: 4.00         # [假设] rad/s^2
+  sniff_resume_ramp: 0.80  # [假设] 停嗅后自然再起步的加速时间 s
+  boundary_soft: 0.55      # [假设] 距边界多近开始软回正 m
+  body_radius: 0.16
+
+g1:
+  startup_delay: 0.30      # [假设] 起步等待 s（发出前进命令到开始加速）
+  accel_time: 0.60         # [假设] 0 -> v_max 的时间 s
+  stop_time: 0.45          # [假设] v_max -> 0 的停车惯性 s
+  brake_time: 0.20         # [假设] 主动停步（STOP）制动时间 s
+  v_max: 0.85              # [假设] 前进速度上限 m/s
+  v_low: 0.55              # [假设] 低速前进 m/s
+  yaw_rate_max: 1.05       # [假设] 原地转向率上限 rad/s
+  yaw_accel: 3.00          # [假设] 转向角加速度 rad/s^2
+  lateral_ratio: 0.18      # [假设] 侧移 / 前进速度比（首版不启用，参数保留）
+  lateral_v_max: 0.20      # [假设] 侧移速度上限 m/s
+  turn_then_forward: true  # 首版「先转向再前进」
+  align_omega_gate: 0.18   # 转向中抑制前进的角速度门限 rad/s
+  body_radius: 0.28
+  stop_speed_eps: 0.03     # 判定「停稳」的速度阈值 m/s
+
+camera:
+  hfov_deg: 69.0           # 头部 RGB 水平视场角（现场依据：原厂 1920x1080 头部相机）
+  near_blind: 0.45         # [假设] 近处盲区 m
+  max_range: 5.20          # [假设] 可见最远距离 m
+  depth_max_range: 4.20    # [假设] 对齐深度可用最远距离 m
+  obs_delay: 0.15          # [假设] 观测到达延迟 s
+  drop_prob: 0.025         # [假设] 随机漏检概率 / 帧
+  bearing_sigma: 0.020     # [假设] 方位高斯扰动 rad
+  distance_sigma: 0.045    # [假设] 距离高斯扰动 m
+  depth_missing_prob: 0.02 # [假设] 基础深度缺失概率 / 帧
+  depth_missing_edge_boost: 0.06  # [假设] 视场边缘 / 远距额外深度缺失
+  edge_ratio: 0.80         # 视场边缘事件阈值（占半视场角比例）
+  history_len: 4           # 观测空间里的最近观测步数
+
+leash:
+  length: 2.60             # [假设] 有效绳长 m
+  comfort_min: 0.85        # [假设] 舒适距离带下限 m
+  comfort_max: 1.75        # [假设] 舒适距离带上限 m
+  slack_ref: 0.90          # 松弛量视觉参考 m
+  wrap_bearing: 1.90       # [假设] 进入侧后方的方位门限 rad
+  wrap_rate_threshold: 0.25  # [假设] 持续方位变化率门限 rad/s
+  wrap_window: 1.00        # [假设] 绕身风险累计窗口 s
+
+shield:
+  max_obs_age: 0.60        # [假设] 可靠观测最大年龄 s
+  min_clearance: 0.42      # [假设] 允许前进的最小前方净空 m
+  min_clearance_mat: 0.55  # [假设] 朝禁入区方向的最小净空 m
+
+baseline:
+  follow_start: 2.00       # 开始跟随门限 m（> comfort_max）
+  follow_stop: 1.55        # 恢复等待门限 m（< follow_start，迟滞）
+  align_band: 0.16         # 对正门限 rad
+  edge_band: 0.42          # 贴边先转向门限 rad
+  settle_hold: 0.60        # 进入舒适区后保持多久才停 s
+  lost_stop: true
+
+reward:
+  dt_scale: true           # 按决策周期 0.2 s 折算
+  comfort_free: 0.20       # KT 在舒适带内、可见且 G1 静止：自由活动
+  visible: 0.12            # 保持可见（v2 上调：抑制「把 KT 转出视野」的退化行为）
+  slack: 0.05              # 牵引绳松弛
+  follow_progress: 2.00    # 距离超出舒适带时，每缩短 1 m 的奖励
+  overrun_step: -0.90      # 超绳长持续惩罚 /s
+  overrun_event: -1.20     # 超绳长上升沿
+  collision_event: -1.50   # 碰撞上升沿
+  wrap_risk: -0.60         # 绕身风险持续 /s
+  wrap_event: -0.50        # 绕身事件
+  walk_while_lost: -0.70   # 丢失期间继续行走 /s
+  action_switch: -0.020    # 频繁起停 / 切换
+  idle_exploit: -0.45      # 该跟不跟（站桩刷分防护）/s
+  # v2 修复：站桩判定改用「KT 真实距离」（仅评分可见），堵住
+  # 「故意让目标出视野以绕过 idle_exploit」的奖励漏洞。
+  # 丢失目标时前进仍被限制层禁止，惩罚只促使原地分段转向搜索（PRD P0）。
+  idle_exploit_true_distance: true
+  spin_exploit: -0.25      # 连续旋转刷分防护 /s
+  mat_entry: -0.35         # KT 进入禁入区 /s
+  spin_window: 8           # 连续同向转动作多少步算旋转刷分
+
+randomization:
+  # 缺测参数的范围随机化；评估（eval）默认关闭，保证同轨迹同参数公平对比
+  enabled: true
+  ranges:
+    g1.startup_delay:      [0.20, 0.45]
+    g1.v_max:              [0.70, 1.00]
+    g1.stop_time:          [0.30, 0.60]
+    g1.yaw_rate_max:       [0.85, 1.25]
+    g1.lateral_ratio:      [0.12, 0.25]
+    camera.obs_delay:      [0.10, 0.22]
+    camera.drop_prob:      [0.010, 0.050]
+    camera.bearing_sigma:  [0.010, 0.035]
+    camera.distance_sigma: [0.020, 0.070]
+    camera.depth_missing_prob: [0.010, 0.040]
+    kt.v_max:              [1.10, 1.45]
+
+training:
+  total_timesteps: 120000
+  n_envs: 4
+  n_steps: 256
+  batch_size: 128
+  learning_rate: 0.0003
+  gamma: 0.99
+  seed: 20261207
+  training_seeds: [101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112]
+  holdout_seeds:  [901, 902, 903, 904, 905, 906]

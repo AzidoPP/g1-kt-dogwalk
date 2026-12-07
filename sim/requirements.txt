@@ -1,0 +1,11 @@
+# G1 遛 TianRacer KT · 二维仿真依赖（Python 3.12，CPU 即可）
+# 安装： .venv/Scripts/python.exe -m pip install -r sim/requirements.txt
+numpy>=1.26,<2.3
+gymnasium>=1.0,<2
+stable-baselines3>=2.4,<3
+torch>=2.2
+pygame-ce>=2.5
+PyYAML>=6
+imageio-ffmpeg>=0.5
+matplotlib>=3.8
+tqdm

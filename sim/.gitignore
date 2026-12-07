@@ -1,0 +1,6 @@
+# 临时调试帧 / 训练 stdout（正式回放 MP4、报告、权重与轨迹均入库）
+artifacts/reports/_*.png
+artifacts/reports/train_*_stdout.txt
+artifacts/screenshots/
+__pycache__/
+*.pyc

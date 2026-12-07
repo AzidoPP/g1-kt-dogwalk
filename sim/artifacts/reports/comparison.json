@@ -1,0 +1,6754 @@
+{
+  "generated_at": "2026-12-07T10:33:37",
+  "seed": 20261207,
+  "set": "all",
+  "model": "D:\\Documents\\ChatGPT\\Tianracer无人车项目\\g1-kt-dogwalk-sim\\sim\\artifacts\\checkpoints\\ppo_final.zip",
+  "results": {
+    "edge_cross": {
+      "meta": {
+        "seed": 20261308,
+        "split": "demo",
+        "description": "② 贴边横穿：左右连续横穿视场边缘，逼 G1 先转向",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 35.45,
+        "visible_ratio": 0.7878,
+        "comfort_time": 19.05,
+        "overrun_time": 4.9,
+        "overrun_count": 3,
+        "loss_events": 21,
+        "reacquire_mean": 0.273,
+        "reacquire_max": 3.7,
+        "reacquire_times": [
+          0.05,
+          0.8,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          3.7,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 0,
+        "recall_count": 0,
+        "idle_move_time_in_comfort": 0.0,
+        "idle_move_ratio_in_comfort": 0.0,
+        "standstill_ratio": 0.4478,
+        "spin_ratio": 0.3778,
+        "action_switches": 64,
+        "shield_blocks": 0,
+        "total_reward": -7.564,
+        "reward_terms": {
+          "comfort_free": 3.68,
+          "visible": 4.248,
+          "slack": 0.661,
+          "follow_progress": 4.567,
+          "overrun_step": -4.5,
+          "overrun_event": -3.6,
+          "collision_event": 0.0,
+          "wrap_risk": -0.12,
+          "wrap_event": 0.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.42,
+          "action_switch": -1.28,
+          "idle_exploit": -10.8,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.75,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 4.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.80s"
+          },
+          {
+            "t": 5.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.85,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 9.3,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 10.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 11.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 13.45,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 14.65,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 15.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 15.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 15.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 15.65,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 18.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 19.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 20.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 20.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 23.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 23.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 23.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 23.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 24.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 25.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 29.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 3.70s"
+          },
+          {
+            "t": 30.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 30.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 31.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 31.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 32.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 32.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 35.15,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 37.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 37.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 38.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 38.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 38.85,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 38.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 40.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 40.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 40.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 40.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 40.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 42.2,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 21,
+            "reacquire": 20,
+            "overrun": 3,
+            "stop": 6,
+            "edge": 3
+          },
+          "actions": {
+            "0": 65,
+            "1": 43,
+            "3": 24,
+            "4": 51,
+            "2": 42
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 14.15,
+        "visible_ratio": 0.3144,
+        "comfort_time": 18.75,
+        "overrun_time": 4.9,
+        "overrun_count": 1,
+        "loss_events": 7,
+        "reacquire_mean": 0.208,
+        "reacquire_max": 0.85,
+        "reacquire_times": [
+          0.05,
+          0.85,
+          0.05,
+          0.05,
+          0.05,
+          0.2
+        ],
+        "collision_count": 0,
+        "wrap_count": 2,
+        "recall_count": 0,
+        "idle_move_time_in_comfort": 3.25,
+        "idle_move_ratio_in_comfort": 0.1733,
+        "standstill_ratio": 0.76,
+        "spin_ratio": 0.0933,
+        "action_switches": 30,
+        "shield_blocks": 146,
+        "total_reward": -8.088,
+        "reward_terms": {
+          "comfort_free": 1.08,
+          "visible": 1.704,
+          "slack": 0.986,
+          "follow_progress": 1.802,
+          "overrun_step": -4.32,
+          "overrun_event": -1.2,
+          "collision_event": 0.0,
+          "wrap_risk": -0.12,
+          "wrap_event": -1.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.28,
+          "action_switch": -0.62,
+          "idle_exploit": -6.12,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.85s"
+          },
+          {
+            "t": 4.4,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 5.25,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 5.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 5.6,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.65,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.95,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 9.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 11.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 11.6,
+            "kind": "shield",
+            "detail": "距离无效 · 禁止继续前进"
+          },
+          {
+            "t": 12.95,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 13.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 13.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 13.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.20s"
+          },
+          {
+            "t": 13.3,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 15.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.4,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 18.15,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 24.05,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 37.6,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.25s",
+            "实际停稳 0.25s"
+          ],
+          "shield_events": [
+            "目标丢失 · 禁止继续前进",
+            "距离无效 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 7,
+            "loss": 7,
+            "reacquire": 6,
+            "shield": 3,
+            "edge": 3,
+            "wrap": 2,
+            "overrun": 1
+          },
+          "actions": {
+            "3": 180,
+            "4": 24,
+            "1": 17,
+            "2": 4
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "holdout_0901": {
+      "meta": {
+        "seed": 901,
+        "split": "holdout",
+        "description": "留出评估轨迹（训练未见过）",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 24.55,
+        "visible_ratio": 0.5456,
+        "comfort_time": 18.4,
+        "overrun_time": 9.05,
+        "overrun_count": 3,
+        "loss_events": 15,
+        "reacquire_mean": 1.363,
+        "reacquire_max": 16.35,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          2.35,
+          0.05,
+          0.1,
+          16.35,
+          0.05,
+          0.05,
+          1.05,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 2,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 0.45,
+        "idle_move_ratio_in_comfort": 0.0245,
+        "standstill_ratio": 0.5422,
+        "spin_ratio": 0.2933,
+        "action_switches": 49,
+        "shield_blocks": 0,
+        "total_reward": -10.921,
+        "reward_terms": {
+          "comfort_free": 1.32,
+          "visible": 2.976,
+          "slack": 0.76,
+          "follow_progress": 7.043,
+          "overrun_step": -8.1,
+          "overrun_event": -3.6,
+          "collision_event": 0.0,
+          "wrap_risk": -0.24,
+          "wrap_event": -1.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.28,
+          "action_switch": -0.98,
+          "idle_exploit": -8.82,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.25,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 8.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 9.05,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 9.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 9.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 9.4,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 12.1,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.63m"
+          },
+          {
+            "t": 12.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 13.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 2.35s"
+          },
+          {
+            "t": 17.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 17.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 18.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 19.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 19.5,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 19.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 25.85,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 30.2,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 36.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 16.35s"
+          },
+          {
+            "t": 36.0,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 36.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 36.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 36.1,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 37.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 37.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 37.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 37.2,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.62m"
+          },
+          {
+            "t": 37.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 37.45,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 38.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.05s"
+          },
+          {
+            "t": 39.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 39.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 39.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 42.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 42.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 44.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.05s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 15,
+            "reacquire": 15,
+            "stop": 9,
+            "overrun": 3,
+            "edge": 5,
+            "wrap": 2,
+            "recall": 1
+          },
+          "actions": {
+            "0": 23,
+            "1": 31,
+            "3": 34,
+            "2": 35,
+            "4": 102
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 17.4,
+        "visible_ratio": 0.3867,
+        "comfort_time": 30.1,
+        "overrun_time": 0.2,
+        "overrun_count": 1,
+        "loss_events": 13,
+        "reacquire_mean": 2.183,
+        "reacquire_max": 19.45,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.2,
+          2.35,
+          0.05,
+          19.45,
+          0.1,
+          3.75,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 4,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 6.0,
+        "idle_move_ratio_in_comfort": 0.1993,
+        "standstill_ratio": 0.6911,
+        "spin_ratio": 0.1156,
+        "action_switches": 37,
+        "shield_blocks": 29,
+        "total_reward": -2.413,
+        "reward_terms": {
+          "comfort_free": 1.72,
+          "visible": 2.136,
+          "slack": 1.097,
+          "follow_progress": 0.154,
+          "overrun_step": -0.18,
+          "overrun_event": -1.2,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": -2.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -0.76,
+          "idle_exploit": -3.24,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 7.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 10.8,
+            "kind": "shield",
+            "detail": "距离无效 · 禁止继续前进"
+          },
+          {
+            "t": 13.3,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 13.45,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 13.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 13.65,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.20s"
+          },
+          {
+            "t": 13.65,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 13.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.4,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 16.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 2.35s"
+          },
+          {
+            "t": 16.1,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 17.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 17.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.9,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 26.05,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          },
+          {
+            "t": 26.7,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 30.9,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 36.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 19.45s"
+          },
+          {
+            "t": 36.75,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 36.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 36.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 37.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 37.45,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 38.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 40.95,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 3.75s"
+          },
+          {
+            "t": 43.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 43.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 43.6,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 44.5,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 44.6,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.25s"
+          ],
+          "shield_events": [
+            "距离无效 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 5,
+            "loss": 13,
+            "reacquire": 12,
+            "shield": 4,
+            "edge": 4,
+            "wrap": 4,
+            "overrun": 1,
+            "recall": 1
+          },
+          "actions": {
+            "3": 71,
+            "4": 128,
+            "1": 16,
+            "2": 10
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "holdout_0902": {
+      "meta": {
+        "seed": 902,
+        "split": "holdout",
+        "description": "留出评估轨迹（训练未见过）",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 33.95,
+        "visible_ratio": 0.7544,
+        "comfort_time": 19.7,
+        "overrun_time": 2.5,
+        "overrun_count": 1,
+        "loss_events": 20,
+        "reacquire_mean": 0.552,
+        "reacquire_max": 7.75,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          2.1,
+          0.05,
+          7.75,
+          0.05,
+          0.1,
+          0.05,
+          0.3,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 1,
+        "recall_count": 0,
+        "idle_move_time_in_comfort": 0.75,
+        "idle_move_ratio_in_comfort": 0.0381,
+        "standstill_ratio": 0.4078,
+        "spin_ratio": 0.4044,
+        "action_switches": 68,
+        "shield_blocks": 0,
+        "total_reward": -0.368,
+        "reward_terms": {
+          "comfort_free": 3.52,
+          "visible": 4.152,
+          "slack": 0.836,
+          "follow_progress": 4.834,
+          "overrun_step": -2.16,
+          "overrun_event": -1.2,
+          "collision_event": 0.0,
+          "wrap_risk": -0.48,
+          "wrap_event": -0.5,
+          "mat_entry": 0.0,
+          "walk_while_lost": 0.0,
+          "action_switch": -1.36,
+          "idle_exploit": -8.01,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.25,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          },
+          {
+            "t": 5.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 7.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 2.10s"
+          },
+          {
+            "t": 7.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 7.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 9.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 9.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 15.45,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 15.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.65,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 23.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 7.75s"
+          },
+          {
+            "t": 23.3,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 24.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 24.55,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 24.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 24.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 27.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 27.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 27.7,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 27.85,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 28.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.30s"
+          },
+          {
+            "t": 28.15,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 28.45,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 28.5,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 28.5,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 29.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 29.55,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 29.7,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 31.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 32.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 32.7,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 32.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 34.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 35.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 36.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 36.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 36.85,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 36.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 38.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 38.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 43.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 43.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 44.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 44.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 44.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 44.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.20s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 20,
+            "reacquire": 20,
+            "overrun": 1,
+            "stop": 8,
+            "edge": 6,
+            "wrap": 1
+          },
+          "actions": {
+            "0": 56,
+            "1": 41,
+            "3": 21,
+            "2": 50,
+            "4": 57
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 16.7,
+        "visible_ratio": 0.3711,
+        "comfort_time": 33.15,
+        "overrun_time": 0.0,
+        "overrun_count": 0,
+        "loss_events": 9,
+        "reacquire_mean": 0.312,
+        "reacquire_max": 2.1,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          2.1,
+          0.05,
+          0.05,
+          0.1
+        ],
+        "collision_count": 0,
+        "wrap_count": 8,
+        "recall_count": 0,
+        "idle_move_time_in_comfort": 2.6,
+        "idle_move_ratio_in_comfort": 0.0784,
+        "standstill_ratio": 0.75,
+        "spin_ratio": 0.1289,
+        "action_switches": 33,
+        "shield_blocks": 133,
+        "total_reward": -0.802,
+        "reward_terms": {
+          "comfort_free": 2.36,
+          "visible": 1.992,
+          "slack": 1.194,
+          "follow_progress": 0.122,
+          "overrun_step": 0.0,
+          "overrun_event": 0.0,
+          "collision_event": 0.0,
+          "wrap_risk": -0.12,
+          "wrap_event": -4.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -0.68,
+          "idle_exploit": -1.53,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 2.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 6.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 7.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 2.10s"
+          },
+          {
+            "t": 7.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 7.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 16.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 16.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 19.1,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 19.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 20.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 21.1,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 22.9,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 24.55,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 29.6,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 32.85,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 33.7,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 35.05,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 39.3,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s"
+          ],
+          "shield_events": [
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 4,
+            "loss": 9,
+            "reacquire": 8,
+            "shield": 2,
+            "edge": 1,
+            "wrap": 8
+          },
+          "actions": {
+            "3": 153,
+            "4": 43,
+            "1": 7,
+            "2": 22
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "holdout_0903": {
+      "meta": {
+        "seed": 903,
+        "split": "holdout",
+        "description": "留出评估轨迹（训练未见过）",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 19.25,
+        "visible_ratio": 0.4278,
+        "comfort_time": 20.25,
+        "overrun_time": 5.2,
+        "overrun_count": 3,
+        "loss_events": 14,
+        "reacquire_mean": 0.631,
+        "reacquire_max": 5.15,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          1.7,
+          0.8,
+          0.05,
+          0.1,
+          0.05,
+          5.15,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 3,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 1.15,
+        "idle_move_ratio_in_comfort": 0.0568,
+        "standstill_ratio": 0.7033,
+        "spin_ratio": 0.16,
+        "action_switches": 36,
+        "shield_blocks": 0,
+        "total_reward": -11.902,
+        "reward_terms": {
+          "comfort_free": 1.84,
+          "visible": 2.256,
+          "slack": 0.799,
+          "follow_progress": 3.123,
+          "overrun_step": -4.68,
+          "overrun_event": -3.6,
+          "collision_event": 0.0,
+          "wrap_risk": -0.12,
+          "wrap_event": -1.5,
+          "mat_entry": -0.84,
+          "walk_while_lost": 0.0,
+          "action_switch": -0.72,
+          "idle_exploit": -8.46,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.9,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.62m"
+          },
+          {
+            "t": 7.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.70s"
+          },
+          {
+            "t": 7.7,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 11.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 14.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 15.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.80s"
+          },
+          {
+            "t": 17.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 17.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 19.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 19.8,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 19.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.05,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          },
+          {
+            "t": 25.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 5.15s"
+          },
+          {
+            "t": 25.05,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 25.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 26.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 27.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 27.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 27.35,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 27.45,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 30.15,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 30.65,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.62m"
+          },
+          {
+            "t": 38.3,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 38.75,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 39.45,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.25s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 14,
+            "reacquire": 13,
+            "overrun": 3,
+            "edge": 4,
+            "stop": 1,
+            "recall": 1,
+            "wrap": 3
+          },
+          "actions": {
+            "0": 41,
+            "1": 22,
+            "2": 14,
+            "4": 131,
+            "3": 17
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 18.5,
+        "visible_ratio": 0.4111,
+        "comfort_time": 29.5,
+        "overrun_time": 0.0,
+        "overrun_count": 0,
+        "loss_events": 13,
+        "reacquire_mean": 0.763,
+        "reacquire_max": 6.35,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          1.5,
+          0.8,
+          0.05,
+          0.1,
+          6.35,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 4,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 6.15,
+        "idle_move_ratio_in_comfort": 0.2085,
+        "standstill_ratio": 0.6067,
+        "spin_ratio": 0.1778,
+        "action_switches": 48,
+        "shield_blocks": 117,
+        "total_reward": -1.589,
+        "reward_terms": {
+          "comfort_free": 1.72,
+          "visible": 2.184,
+          "slack": 1.12,
+          "follow_progress": 1.077,
+          "overrun_step": 0.0,
+          "overrun_event": 0.0,
+          "collision_event": 0.0,
+          "wrap_risk": -0.36,
+          "wrap_event": -2.0,
+          "mat_entry": -0.84,
+          "walk_while_lost": 0.0,
+          "action_switch": -0.98,
+          "idle_exploit": -3.51,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 7.0,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 7.5,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.50s"
+          },
+          {
+            "t": 7.5,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 10.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 12.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 14.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 14.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 15.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.80s"
+          },
+          {
+            "t": 16.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 16.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 17.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 18.5,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 18.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 19.6,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 25.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 6.35s"
+          },
+          {
+            "t": 25.0,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 25.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 25.95,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 26.35,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 26.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 27.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 27.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 27.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 28.6,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 29.2,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 29.95,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 30.15,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 34.45,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 39.3,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.25s"
+          ],
+          "shield_events": [
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 7,
+            "loss": 13,
+            "reacquire": 12,
+            "shield": 4,
+            "edge": 4,
+            "wrap": 4,
+            "recall": 1
+          },
+          "actions": {
+            "3": 162,
+            "4": 23,
+            "1": 29,
+            "2": 11
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "holdout_0904": {
+      "meta": {
+        "seed": 904,
+        "split": "holdout",
+        "description": "留出评估轨迹（训练未见过）",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 25.05,
+        "visible_ratio": 0.5567,
+        "comfort_time": 22.05,
+        "overrun_time": 5.85,
+        "overrun_count": 2,
+        "loss_events": 16,
+        "reacquire_mean": 0.867,
+        "reacquire_max": 6.05,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          6.05,
+          2.05,
+          0.05,
+          0.1,
+          0.05,
+          4.0,
+          0.3,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 2,
+        "recall_count": 0,
+        "idle_move_time_in_comfort": 1.35,
+        "idle_move_ratio_in_comfort": 0.0612,
+        "standstill_ratio": 0.6178,
+        "spin_ratio": 0.2222,
+        "action_switches": 40,
+        "shield_blocks": 0,
+        "total_reward": -6.267,
+        "reward_terms": {
+          "comfort_free": 3.48,
+          "visible": 2.952,
+          "slack": 0.731,
+          "follow_progress": 4.409,
+          "overrun_step": -5.4,
+          "overrun_event": -2.4,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": -1.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -0.8,
+          "idle_exploit": -8.1,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.0,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 7.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 13.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 6.05s"
+          },
+          {
+            "t": 13.1,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 14.55,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 15.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 15.75,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 17.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 2.05s"
+          },
+          {
+            "t": 17.35,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 21.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 22.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 22.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 23.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 25.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 25.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 25.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 29.5,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 4.00s"
+          },
+          {
+            "t": 29.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 30.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.30s"
+          },
+          {
+            "t": 30.7,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 30.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 31.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 31.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 34.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 38.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 39.45,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 40.45,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 42.5,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.25s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 16,
+            "reacquire": 15,
+            "edge": 4,
+            "overrun": 2,
+            "stop": 1,
+            "wrap": 2
+          },
+          "actions": {
+            "0": 56,
+            "2": 27,
+            "1": 23,
+            "4": 102,
+            "3": 17
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 22.85,
+        "visible_ratio": 0.5078,
+        "comfort_time": 25.9,
+        "overrun_time": 2.55,
+        "overrun_count": 1,
+        "loss_events": 17,
+        "reacquire_mean": 1.303,
+        "reacquire_max": 8.5,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          5.8,
+          2.05,
+          0.4,
+          0.05,
+          0.1,
+          4.2,
+          0.3,
+          8.5,
+          0.05,
+          0.35,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 2,
+        "recall_count": 0,
+        "idle_move_time_in_comfort": 5.7,
+        "idle_move_ratio_in_comfort": 0.2201,
+        "standstill_ratio": 0.5611,
+        "spin_ratio": 0.1644,
+        "action_switches": 59,
+        "shield_blocks": 92,
+        "total_reward": -2.354,
+        "reward_terms": {
+          "comfort_free": 2.08,
+          "visible": 2.784,
+          "slack": 0.889,
+          "follow_progress": 3.243,
+          "overrun_step": -2.34,
+          "overrun_event": -1.2,
+          "collision_event": 0.0,
+          "wrap_risk": -0.12,
+          "wrap_event": -1.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": 0.0,
+          "action_switch": -1.2,
+          "idle_exploit": -5.49,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 6.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 7.8,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 12.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 5.80s"
+          },
+          {
+            "t": 12.75,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 14.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 15.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.0,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 16.3,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 17.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 2.05s"
+          },
+          {
+            "t": 17.1,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 17.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.40s"
+          },
+          {
+            "t": 17.8,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 19.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 20.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 22.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.95,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 23.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 23.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 23.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 24.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 25.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 25.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 26.4,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 29.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 4.20s"
+          },
+          {
+            "t": 29.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 30.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.30s"
+          },
+          {
+            "t": 30.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 30.4,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 30.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 31.4,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 34.25,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 37.1,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 39.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 8.50s"
+          },
+          {
+            "t": 39.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 39.55,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 39.75,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 39.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 40.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.35s"
+          },
+          {
+            "t": 40.25,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 40.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 40.95,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 42.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 44.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 44.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 45.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.10s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.20s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 10,
+            "loss": 17,
+            "reacquire": 17,
+            "shield": 5,
+            "edge": 6,
+            "overrun": 1,
+            "wrap": 2
+          },
+          "actions": {
+            "3": 151,
+            "4": 37,
+            "2": 14,
+            "1": 23
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "holdout_0905": {
+      "meta": {
+        "seed": 905,
+        "split": "holdout",
+        "description": "留出评估轨迹（训练未见过）",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 24.15,
+        "visible_ratio": 0.5367,
+        "comfort_time": 17.45,
+        "overrun_time": 6.05,
+        "overrun_count": 4,
+        "loss_events": 16,
+        "reacquire_mean": 1.303,
+        "reacquire_max": 13.2,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.4,
+          0.05,
+          4.5,
+          0.2,
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          13.2,
+          0.05,
+          1.95
+        ],
+        "collision_count": 0,
+        "wrap_count": 0,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 0.8,
+        "idle_move_ratio_in_comfort": 0.0458,
+        "standstill_ratio": 0.5456,
+        "spin_ratio": 0.2844,
+        "action_switches": 51,
+        "shield_blocks": 0,
+        "total_reward": -11.511,
+        "reward_terms": {
+          "comfort_free": 1.88,
+          "visible": 2.856,
+          "slack": 0.601,
+          "follow_progress": 5.042,
+          "overrun_step": -5.4,
+          "overrun_event": -4.8,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": 0.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -1.02,
+          "idle_exploit": -10.53,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.25,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.63m"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 5.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.40s"
+          },
+          {
+            "t": 5.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 10.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 11.6,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          },
+          {
+            "t": 11.7,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 4.50s"
+          },
+          {
+            "t": 19.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 19.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.20s"
+          },
+          {
+            "t": 19.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 19.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 19.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 20.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 22.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.35,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          },
+          {
+            "t": 22.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 23.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 23.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 24.45,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 24.5,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 25.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 25.45,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 25.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 29.85,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.62m"
+          },
+          {
+            "t": 35.05,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 38.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 13.20s"
+          },
+          {
+            "t": 38.7,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 40.85,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 40.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 41.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 41.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 43.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.95s"
+          },
+          {
+            "t": 43.8,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.05s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 16,
+            "reacquire": 16,
+            "overrun": 4,
+            "stop": 7,
+            "edge": 3,
+            "recall": 1
+          },
+          "actions": {
+            "0": 20,
+            "1": 37,
+            "2": 27,
+            "3": 31,
+            "4": 110
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 15.05,
+        "visible_ratio": 0.3344,
+        "comfort_time": 22.4,
+        "overrun_time": 0.0,
+        "overrun_count": 0,
+        "loss_events": 10,
+        "reacquire_mean": 2.061,
+        "reacquire_max": 17.75,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.4,
+          0.05,
+          17.75,
+          0.05,
+          0.1
+        ],
+        "collision_count": 0,
+        "wrap_count": 2,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 5.8,
+        "idle_move_ratio_in_comfort": 0.2589,
+        "standstill_ratio": 0.72,
+        "spin_ratio": 0.08,
+        "action_switches": 35,
+        "shield_blocks": 87,
+        "total_reward": -4.965,
+        "reward_terms": {
+          "comfort_free": 0.84,
+          "visible": 1.8,
+          "slack": 0.887,
+          "follow_progress": 1.018,
+          "overrun_step": 0.0,
+          "overrun_event": 0.0,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": -1.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -0.72,
+          "idle_exploit": -7.65,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 2.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.40s"
+          },
+          {
+            "t": 5.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 6.5,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 8.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 9.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 10.0,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 16.8,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 18.75,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 26.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 17.75s"
+          },
+          {
+            "t": 26.8,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 28.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 31.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 32.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 32.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 32.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 32.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 33.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 33.6,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.05,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.25s",
+            "实际停稳 0.25s",
+            "实际停稳 0.10s"
+          ],
+          "shield_events": [
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 7,
+            "loss": 10,
+            "reacquire": 9,
+            "shield": 2,
+            "edge": 2,
+            "wrap": 2,
+            "recall": 1
+          },
+          "actions": {
+            "3": 133,
+            "4": 74,
+            "1": 8,
+            "2": 10
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "holdout_0906": {
+      "meta": {
+        "seed": 906,
+        "split": "holdout",
+        "description": "留出评估轨迹（训练未见过）",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 14.5,
+        "visible_ratio": 0.3222,
+        "comfort_time": 21.25,
+        "overrun_time": 5.4,
+        "overrun_count": 1,
+        "loss_events": 9,
+        "reacquire_mean": 0.375,
+        "reacquire_max": 1.7,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          1.7,
+          0.05,
+          1.0
+        ],
+        "collision_count": 0,
+        "wrap_count": 7,
+        "recall_count": 3,
+        "idle_move_time_in_comfort": 0.95,
+        "idle_move_ratio_in_comfort": 0.0447,
+        "standstill_ratio": 0.7611,
+        "spin_ratio": 0.1067,
+        "action_switches": 20,
+        "shield_blocks": 0,
+        "total_reward": -7.548,
+        "reward_terms": {
+          "comfort_free": 0.64,
+          "visible": 1.704,
+          "slack": 0.952,
+          "follow_progress": 5.737,
+          "overrun_step": -4.86,
+          "overrun_event": -1.2,
+          "collision_event": 0.0,
+          "wrap_risk": -0.12,
+          "wrap_event": -3.5,
+          "mat_entry": -0.56,
+          "walk_while_lost": 0.0,
+          "action_switch": -0.4,
+          "idle_exploit": -5.94,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 7.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 7.25,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 8.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.70s"
+          },
+          {
+            "t": 8.85,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 15.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 15.75,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 16.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 16.45,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.25,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 17.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.00s"
+          },
+          {
+            "t": 17.45,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 17.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 21.3,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 22.1,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 22.75,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 25.5,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 27.2,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 28.5,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 40.0,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 42.9,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.05s",
+            "实际停稳 0.25s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 9,
+            "reacquire": 8,
+            "stop": 2,
+            "overrun": 1,
+            "recall": 3,
+            "edge": 2,
+            "wrap": 7
+          },
+          "actions": {
+            "0": 18,
+            "1": 10,
+            "2": 14,
+            "4": 163,
+            "3": 20
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 16.4,
+        "visible_ratio": 0.3644,
+        "comfort_time": 28.2,
+        "overrun_time": 2.6,
+        "overrun_count": 1,
+        "loss_events": 11,
+        "reacquire_mean": 1.975,
+        "reacquire_max": 14.95,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          1.45,
+          0.05,
+          0.1,
+          2.95,
+          14.95
+        ],
+        "collision_count": 0,
+        "wrap_count": 6,
+        "recall_count": 3,
+        "idle_move_time_in_comfort": 5.0,
+        "idle_move_ratio_in_comfort": 0.1773,
+        "standstill_ratio": 0.7422,
+        "spin_ratio": 0.0978,
+        "action_switches": 42,
+        "shield_blocks": 134,
+        "total_reward": -2.165,
+        "reward_terms": {
+          "comfort_free": 1.28,
+          "visible": 1.944,
+          "slack": 1.242,
+          "follow_progress": 3.089,
+          "overrun_step": -2.34,
+          "overrun_event": -1.2,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": -3.0,
+          "mat_entry": -0.56,
+          "walk_while_lost": -0.14,
+          "action_switch": -0.86,
+          "idle_exploit": -1.62,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 8.4,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 8.4,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.62m"
+          },
+          {
+            "t": 8.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.45s"
+          },
+          {
+            "t": 8.85,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 10.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 10.2,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 11.2,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 14.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 15.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 16.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 16.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 16.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 16.45,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.25,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 17.4,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 19.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 2.95s"
+          },
+          {
+            "t": 19.4,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 20.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 21.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 21.6,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 25.25,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 28.5,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 34.2,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 35.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 14.95s"
+          },
+          {
+            "t": 36.05,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 36.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 37.0,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 40.4,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 41.9,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 42.55,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.20s"
+          ],
+          "shield_events": [
+            "目标丢失 · 禁止继续前进",
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 6,
+            "loss": 11,
+            "reacquire": 10,
+            "shield": 6,
+            "overrun": 1,
+            "recall": 3,
+            "edge": 2,
+            "wrap": 6
+          },
+          "actions": {
+            "3": 171,
+            "4": 32,
+            "1": 9,
+            "2": 13
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "mat_approach": {
+      "meta": {
+        "seed": 20261310,
+        "split": "demo",
+        "description": "④ 靠近地垫：进入禁入区缓冲区触发召回，车手驶离后恢复",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 40.55,
+        "visible_ratio": 0.9011,
+        "comfort_time": 33.75,
+        "overrun_time": 0.0,
+        "overrun_count": 0,
+        "loss_events": 20,
+        "reacquire_mean": 0.223,
+        "reacquire_max": 3.45,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          3.45
+        ],
+        "collision_count": 0,
+        "wrap_count": 0,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 1.25,
+        "idle_move_ratio_in_comfort": 0.037,
+        "standstill_ratio": 0.3033,
+        "spin_ratio": 0.4267,
+        "action_switches": 77,
+        "shield_blocks": 0,
+        "total_reward": 10.281,
+        "reward_terms": {
+          "comfort_free": 5.64,
+          "visible": 4.848,
+          "slack": 0.974,
+          "follow_progress": 3.109,
+          "overrun_step": 0.0,
+          "overrun_event": 0.0,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": 0.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -1.54,
+          "idle_exploit": -2.61,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 6.95,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 10.85,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 13.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 14.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 14.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 14.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 15.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 17.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 18.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 19.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 22.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 25.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 25.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 26.7,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 26.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 27.85,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 27.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 31.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 32.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 32.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 33.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 33.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 33.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 33.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 34.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 34.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 34.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 35.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 35.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 35.95,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 39.7,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 43.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 3.45s"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 20,
+            "reacquire": 20,
+            "stop": 8,
+            "edge": 2,
+            "recall": 1
+          },
+          "actions": {
+            "0": 65,
+            "3": 35,
+            "4": 29,
+            "2": 48,
+            "1": 48
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 18.3,
+        "visible_ratio": 0.4067,
+        "comfort_time": 25.35,
+        "overrun_time": 0.0,
+        "overrun_count": 0,
+        "loss_events": 10,
+        "reacquire_mean": 0.056,
+        "reacquire_max": 0.1,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 2,
+        "recall_count": 1,
+        "idle_move_time_in_comfort": 4.25,
+        "idle_move_ratio_in_comfort": 0.1677,
+        "standstill_ratio": 0.7778,
+        "spin_ratio": 0.0756,
+        "action_switches": 34,
+        "shield_blocks": 128,
+        "total_reward": -0.97,
+        "reward_terms": {
+          "comfort_free": 1.88,
+          "visible": 2.232,
+          "slack": 1.118,
+          "follow_progress": 0.0,
+          "overrun_step": 0.0,
+          "overrun_event": 0.0,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": -1.0,
+          "mat_entry": 0.0,
+          "walk_while_lost": 0.0,
+          "action_switch": -0.7,
+          "idle_exploit": -4.5,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 10.8,
+            "kind": "shield",
+            "detail": "距离无效 · 禁止继续前进"
+          },
+          {
+            "t": 10.85,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 11.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 14.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 14.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 17.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 18.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 18.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.8,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 20.8,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 40.15,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [
+            "距离无效 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 3,
+            "loss": 10,
+            "reacquire": 9,
+            "shield": 2,
+            "recall": 1,
+            "wrap": 2
+          },
+          "actions": {
+            "3": 159,
+            "4": 49,
+            "2": 11,
+            "1": 6
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "occlusion_return": {
+      "meta": {
+        "seed": 20261309,
+        "split": "demo",
+        "description": "③ 遮挡后回来：穿过软障碍形成短时遮挡，再从原侧返回",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 24.05,
+        "visible_ratio": 0.5344,
+        "comfort_time": 15.05,
+        "overrun_time": 11.9,
+        "overrun_count": 1,
+        "loss_events": 15,
+        "reacquire_mean": 0.318,
+        "reacquire_max": 1.65,
+        "reacquire_times": [
+          0.05,
+          1.6,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          1.65,
+          0.05,
+          0.1,
+          0.05,
+          0.6,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 1,
+        "recall_count": 2,
+        "idle_move_time_in_comfort": 1.05,
+        "idle_move_ratio_in_comfort": 0.0698,
+        "standstill_ratio": 0.5956,
+        "spin_ratio": 0.2267,
+        "action_switches": 43,
+        "shield_blocks": 0,
+        "total_reward": -7.758,
+        "reward_terms": {
+          "comfort_free": 0.48,
+          "visible": 2.904,
+          "slack": 1.025,
+          "follow_progress": 6.283,
+          "overrun_step": -10.8,
+          "overrun_event": -1.2,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": -0.5,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -0.86,
+          "idle_exploit": -4.95,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.1,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.63m"
+          },
+          {
+            "t": 4.35,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 4.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.60s"
+          },
+          {
+            "t": 5.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 6.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.7,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 7.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 7.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 9.95,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 10.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 11.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.65s"
+          },
+          {
+            "t": 13.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 16.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 17.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.95,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 18.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 18.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 20.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 20.55,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 20.6,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 21.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.60s"
+          },
+          {
+            "t": 22.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.2,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 23.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 23.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 25.3,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 26.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 26.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 28.5,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 36.5,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.10s",
+            "实际停稳 0.20s"
+          ],
+          "shield_events": [],
+          "event_kinds": {
+            "loss": 15,
+            "reacquire": 14,
+            "overrun": 1,
+            "recall": 2,
+            "stop": 5,
+            "edge": 1,
+            "wrap": 1
+          },
+          "actions": {
+            "0": 32,
+            "1": 35,
+            "3": 34,
+            "4": 108,
+            "2": 16
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 18.25,
+        "visible_ratio": 0.4056,
+        "comfort_time": 23.4,
+        "overrun_time": 3.8,
+        "overrun_count": 2,
+        "loss_events": 13,
+        "reacquire_mean": 1.488,
+        "reacquire_max": 12.1,
+        "reacquire_times": [
+          0.05,
+          1.5,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          3.75,
+          12.1,
+          0.05,
+          0.1,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 1,
+        "recall_count": 2,
+        "idle_move_time_in_comfort": 4.25,
+        "idle_move_ratio_in_comfort": 0.1816,
+        "standstill_ratio": 0.6956,
+        "spin_ratio": 0.0889,
+        "action_switches": 39,
+        "shield_blocks": 119,
+        "total_reward": -3.24,
+        "reward_terms": {
+          "comfort_free": 1.2,
+          "visible": 2.208,
+          "slack": 1.038,
+          "follow_progress": 3.623,
+          "overrun_step": -3.42,
+          "overrun_event": -2.4,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": -0.5,
+          "mat_entry": 0.0,
+          "walk_while_lost": -0.14,
+          "action_switch": -0.8,
+          "idle_exploit": -4.05,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 2.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 3.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 3.7,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.64m"
+          },
+          {
+            "t": 4.0,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 4.35,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 4.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 1.50s"
+          },
+          {
+            "t": 4.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.95,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.6,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 6.65,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 7.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 7.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 9.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 9.95,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 10.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 11.1,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          },
+          {
+            "t": 11.2,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 14.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 3.75s"
+          },
+          {
+            "t": 16.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 18.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 19.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 20.0,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 31.1,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 12.10s"
+          },
+          {
+            "t": 32.0,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 32.05,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 32.15,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 32.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 33.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 34.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 34.6,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 34.65,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 35.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 36.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 37.0,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 37.95,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s"
+          ],
+          "shield_events": [
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 9,
+            "loss": 13,
+            "reacquire": 12,
+            "overrun": 2,
+            "shield": 4,
+            "recall": 2,
+            "wrap": 1
+          },
+          "actions": {
+            "3": 169,
+            "4": 36,
+            "1": 7,
+            "2": 13
+          },
+          "sampled_params": {}
+        }
+      }
+    },
+    "sniff_then_dash": {
+      "meta": {
+        "seed": 20261307,
+        "split": "demo",
+        "description": "① 闻嗅后冲远：慢走→停嗅→自然再起步→突然加速跑远→回摆",
+        "duration": 45.0
+      },
+      "rule": {
+        "total_time": 45.0,
+        "visible_time": 42.9,
+        "visible_ratio": 0.9533,
+        "comfort_time": 17.45,
+        "overrun_time": 11.85,
+        "overrun_count": 2,
+        "loss_events": 23,
+        "reacquire_mean": 0.093,
+        "reacquire_max": 0.95,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.95,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 0,
+        "recall_count": 2,
+        "idle_move_time_in_comfort": 0.3,
+        "idle_move_ratio_in_comfort": 0.0172,
+        "standstill_ratio": 0.3789,
+        "spin_ratio": 0.4044,
+        "action_switches": 76,
+        "shield_blocks": 18,
+        "total_reward": -9.411,
+        "reward_terms": {
+          "comfort_free": 3.36,
+          "visible": 5.112,
+          "slack": 0.637,
+          "follow_progress": 8.56,
+          "overrun_step": -10.8,
+          "overrun_event": -2.4,
+          "collision_event": 0.0,
+          "wrap_risk": 0.0,
+          "wrap_event": 0.0,
+          "mat_entry": -2.73,
+          "walk_while_lost": 0.0,
+          "action_switch": -1.52,
+          "idle_exploit": -9.63,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.3,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 6.9,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 7.6,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 7.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 11.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 12.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 13.4,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 14.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 14.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 15.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 16.75,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.61m"
+          },
+          {
+            "t": 16.8,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 17.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 18.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 18.4,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 19.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.4,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 19.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 20.4,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 21.4,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 22.4,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 22.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 24.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 25.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 25.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 25.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 26.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 26.7,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 26.75,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 27.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 27.85,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 27.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 33.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 33.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 33.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 34.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 34.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 34.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 35.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 35.75,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 35.8,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 37.05,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 37.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 38.0,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.95s"
+          },
+          {
+            "t": 43.2,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 43.25,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 44.6,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 44.65,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 44.95,
+            "kind": "loss",
+            "detail": "目标丢失"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.20s",
+            "实际停稳 0.20s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s",
+            "实际停稳 0.05s"
+          ],
+          "shield_events": [
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离"
+          ],
+          "event_kinds": {
+            "loss": 23,
+            "reacquire": 22,
+            "overrun": 2,
+            "recall": 2,
+            "shield": 6,
+            "stop": 10
+          },
+          "actions": {
+            "0": 67,
+            "1": 48,
+            "4": 19,
+            "3": 48,
+            "2": 43
+          },
+          "sampled_params": {}
+        }
+      },
+      "ppo": {
+        "total_time": 45.0,
+        "visible_time": 25.25,
+        "visible_ratio": 0.5611,
+        "comfort_time": 19.65,
+        "overrun_time": 5.25,
+        "overrun_count": 2,
+        "loss_events": 13,
+        "reacquire_mean": 0.054,
+        "reacquire_max": 0.1,
+        "reacquire_times": [
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.1,
+          0.05,
+          0.05,
+          0.05,
+          0.05,
+          0.05
+        ],
+        "collision_count": 0,
+        "wrap_count": 2,
+        "recall_count": 2,
+        "idle_move_time_in_comfort": 3.95,
+        "idle_move_ratio_in_comfort": 0.201,
+        "standstill_ratio": 0.7556,
+        "spin_ratio": 0.08,
+        "action_switches": 32,
+        "shield_blocks": 128,
+        "total_reward": -6.713,
+        "reward_terms": {
+          "comfort_free": 1.84,
+          "visible": 3.024,
+          "slack": 1.045,
+          "follow_progress": 4.728,
+          "overrun_step": -4.86,
+          "overrun_event": -2.4,
+          "collision_event": 0.0,
+          "wrap_risk": -0.12,
+          "wrap_event": -1.0,
+          "mat_entry": -2.73,
+          "walk_while_lost": 0.0,
+          "action_switch": -0.66,
+          "idle_exploit": -5.58,
+          "spin_exploit": 0.0
+        },
+        "events": [
+          {
+            "t": 0.8,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 1.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 1.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 3.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 3.4,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 3.45,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 4.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 4.85,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.1,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.15,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 5.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 5.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 6.9,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 7.15,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.62m"
+          },
+          {
+            "t": 7.6,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 7.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 10.0,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 10.4,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 10.8,
+            "kind": "shield",
+            "detail": "距离无效 · 禁止继续前进"
+          },
+          {
+            "t": 12.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.25s"
+          },
+          {
+            "t": 13.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 14.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.20s"
+          },
+          {
+            "t": 14.6,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 14.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 14.7,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 14.8,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 14.9,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.10s"
+          },
+          {
+            "t": 14.9,
+            "kind": "edge",
+            "detail": "贴边 · 目标逼近视场边缘"
+          },
+          {
+            "t": 16.2,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 16.8,
+            "kind": "recall",
+            "detail": "召回 · KT 接近禁入区地垫"
+          },
+          {
+            "t": 17.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.05s"
+          },
+          {
+            "t": 17.25,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 17.3,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 17.9,
+            "kind": "overrun",
+            "detail": "超绳长 · d=2.60m"
+          },
+          {
+            "t": 18.0,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 18.0,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 18.3,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 18.35,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 19.35,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 19.4,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 19.8,
+            "kind": "shield",
+            "detail": "召回 · 等待车手驶离"
+          },
+          {
+            "t": 22.55,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 22.6,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 23.6,
+            "kind": "stop",
+            "detail": "实际停稳 0.10s"
+          },
+          {
+            "t": 25.65,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 25.7,
+            "kind": "reacquire",
+            "detail": "重新看见 · 用时 0.05s"
+          },
+          {
+            "t": 25.9,
+            "kind": "loss",
+            "detail": "目标丢失"
+          },
+          {
+            "t": 26.8,
+            "kind": "shield",
+            "detail": "目标丢失 · 禁止继续前进"
+          },
+          {
+            "t": 29.2,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          },
+          {
+            "t": 42.0,
+            "kind": "wrap",
+            "detail": "绕身 · KT 进入机体侧后方（评分事件）"
+          }
+        ],
+        "_diagnostics": {
+          "stop_events": [
+            "实际停稳 0.10s",
+            "实际停稳 0.20s",
+            "实际停稳 0.10s",
+            "实际停稳 0.25s",
+            "实际停稳 0.05s",
+            "实际停稳 0.20s",
+            "实际停稳 0.10s",
+            "实际停稳 0.05s",
+            "实际停稳 0.10s",
+            "实际停稳 0.10s"
+          ],
+          "shield_events": [
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "距离无效 · 禁止继续前进",
+            "召回 · 等待车手驶离",
+            "召回 · 等待车手驶离",
+            "目标丢失 · 禁止继续前进"
+          ],
+          "event_kinds": {
+            "stop": 10,
+            "loss": 13,
+            "reacquire": 12,
+            "recall": 2,
+            "overrun": 2,
+            "shield": 7,
+            "edge": 3,
+            "wrap": 2
+          },
+          "actions": {
+            "3": 167,
+            "4": 40,
+            "1": 10,
+            "2": 8
+          },
+          "sampled_params": {}
+        }
+      }
+    }
+  },
+  "summary": {
+    "rule": {
+      "n_episodes": 10,
+      "visible_ratio": 0.632,
+      "visible_ratio_sum": 6.32,
+      "overrun_count": 2.0,
+      "overrun_count_sum": 20,
+      "overrun_time": 6.27,
+      "overrun_time_sum": 62.7,
+      "reacquire_mean": 0.5998,
+      "reacquire_mean_sum": 5.998,
+      "collision_count": 0.0,
+      "collision_count_sum": 0,
+      "wrap_count": 1.6,
+      "wrap_count_sum": 16,
+      "idle_move_time_in_comfort": 0.805,
+      "idle_move_time_in_comfort_sum": 8.05,
+      "idle_move_ratio_in_comfort": 0.0395,
+      "idle_move_ratio_in_comfort_sum": 0.395,
+      "standstill_ratio": 0.5303,
+      "standstill_ratio_sum": 5.303,
+      "spin_ratio": 0.2907,
+      "spin_ratio_sum": 2.907,
+      "action_switches": 52.4,
+      "action_switches_sum": 524,
+      "shield_blocks": 1.8,
+      "shield_blocks_sum": 18,
+      "total_reward": -6.2969,
+      "total_reward_sum": -62.969,
+      "reward_terms_mean": {
+        "comfort_free": 2.584,
+        "visible": 3.401,
+        "slack": 0.798,
+        "follow_progress": 5.271,
+        "overrun_step": -5.67,
+        "overrun_event": -2.4,
+        "collision_event": 0.0,
+        "wrap_risk": -0.108,
+        "wrap_event": -0.8,
+        "mat_entry": -0.413,
+        "walk_while_lost": -0.126,
+        "action_switch": -1.048,
+        "idle_exploit": -7.785,
+        "spin_exploit": 0.0
+      }
+    },
+    "ppo": {
+      "n_episodes": 10,
+      "visible_ratio": 0.4063,
+      "visible_ratio_sum": 4.063,
+      "overrun_count": 0.8,
+      "overrun_count_sum": 8,
+      "overrun_time": 1.93,
+      "overrun_time_sum": 19.3,
+      "reacquire_mean": 1.0403,
+      "reacquire_mean_sum": 10.403,
+      "collision_count": 0.0,
+      "collision_count_sum": 0,
+      "wrap_count": 3.3,
+      "wrap_count_sum": 33,
+      "idle_move_time_in_comfort": 4.695,
+      "idle_move_time_in_comfort_sum": 46.95,
+      "idle_move_ratio_in_comfort": 0.1866,
+      "idle_move_ratio_in_comfort_sum": 1.866,
+      "standstill_ratio": 0.706,
+      "standstill_ratio_sum": 7.06,
+      "spin_ratio": 0.1102,
+      "spin_ratio_sum": 1.102,
+      "action_switches": 38.9,
+      "action_switches_sum": 389,
+      "shield_blocks": 111.3,
+      "shield_blocks_sum": 1113,
+      "total_reward": -3.3299,
+      "total_reward_sum": -33.299,
+      "reward_terms_mean": {
+        "comfort_free": 1.6,
+        "visible": 2.201,
+        "slack": 1.062,
+        "follow_progress": 1.886,
+        "overrun_step": -1.746,
+        "overrun_event": -0.96,
+        "collision_event": 0.0,
+        "wrap_risk": -0.084,
+        "wrap_event": -1.65,
+        "mat_entry": -0.413,
+        "walk_while_lost": -0.098,
+        "action_switch": -0.798,
+        "idle_exploit": -4.329,
+        "spin_exploit": 0.0
+      }
+    }
+  },
+  "diagnosis": {
+    "losers": [
+      {
+        "name": "mat_approach",
+        "description": "④ 靠近地垫：进入禁入区缓冲区触发召回，车手驶离后恢复",
+        "delta_reward": -11.25,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 128"
+          },
+          {
+            "metric": "累计奖励",
+            "change": "10.28 → -0.97"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "1.25 → 4.25"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "动作切换次数",
+            "change": "77 → 34"
+          },
+          {
+            "metric": "旋转占比（刷分检查）",
+            "change": "42.7% → 7.6%"
+          },
+          {
+            "metric": "丢失后重获时间 (s)",
+            "change": "0.22 → 0.06"
+          }
+        ],
+        "ppo_events": {
+          "stop": 3,
+          "loss": 10,
+          "reacquire": 9,
+          "shield": 2,
+          "recall": 1,
+          "wrap": 2
+        },
+        "ppo_shield_reasons": {
+          "距离无效": 1,
+          "目标丢失": 1
+        },
+        "ppo_idle": 4.25,
+        "rule_idle": 1.25
+      },
+      {
+        "name": "edge_cross",
+        "description": "② 贴边横穿：左右连续横穿视场边缘，逼 G1 先转向",
+        "delta_reward": -0.52,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 146"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "0.00 → 3.25"
+          },
+          {
+            "metric": "绕身次数",
+            "change": "0 → 2"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "动作切换次数",
+            "change": "64 → 30"
+          },
+          {
+            "metric": "超绳长次数",
+            "change": "3 → 1"
+          },
+          {
+            "metric": "旋转占比（刷分检查）",
+            "change": "37.8% → 9.3%"
+          }
+        ],
+        "ppo_events": {
+          "stop": 7,
+          "loss": 7,
+          "reacquire": 6,
+          "shield": 3,
+          "edge": 3,
+          "wrap": 2,
+          "overrun": 1
+        },
+        "ppo_shield_reasons": {
+          "目标丢失": 2,
+          "距离无效": 1
+        },
+        "ppo_idle": 3.25,
+        "rule_idle": 0.0
+      },
+      {
+        "name": "holdout_0902",
+        "description": "留出评估轨迹（训练未见过）",
+        "delta_reward": -0.43,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 133"
+          },
+          {
+            "metric": "绕身次数",
+            "change": "1 → 8"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "0.75 → 2.60"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "动作切换次数",
+            "change": "68 → 33"
+          },
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "2.50 → 0.00"
+          },
+          {
+            "metric": "超绳长次数",
+            "change": "1 → 0"
+          }
+        ],
+        "ppo_events": {
+          "stop": 4,
+          "loss": 9,
+          "reacquire": 8,
+          "shield": 2,
+          "edge": 1,
+          "wrap": 8
+        },
+        "ppo_shield_reasons": {
+          "目标丢失": 2
+        },
+        "ppo_idle": 2.6,
+        "rule_idle": 0.75
+      }
+    ],
+    "winners": [
+      {
+        "name": "holdout_0903",
+        "description": "留出评估轨迹（训练未见过）",
+        "delta_reward": 10.31,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 117"
+          },
+          {
+            "metric": "动作切换次数",
+            "change": "36 → 48"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "1.15 → 6.15"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "累计奖励",
+            "change": "-11.90 → -1.59"
+          },
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "5.20 → 0.00"
+          },
+          {
+            "metric": "超绳长次数",
+            "change": "3 → 0"
+          }
+        ],
+        "ppo_events": {
+          "stop": 7,
+          "loss": 13,
+          "reacquire": 12,
+          "shield": 4,
+          "edge": 4,
+          "wrap": 4,
+          "recall": 1
+        },
+        "ppo_shield_reasons": {
+          "目标丢失": 4
+        },
+        "ppo_idle": 6.15,
+        "rule_idle": 1.15
+      },
+      {
+        "name": "holdout_0901",
+        "description": "留出评估轨迹（训练未见过）",
+        "delta_reward": 8.51,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 29"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "0.45 → 6.00"
+          },
+          {
+            "metric": "绕身次数",
+            "change": "2 → 4"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "动作切换次数",
+            "change": "49 → 37"
+          },
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "9.05 → 0.20"
+          },
+          {
+            "metric": "累计奖励",
+            "change": "-10.92 → -2.41"
+          }
+        ],
+        "ppo_events": {
+          "stop": 5,
+          "loss": 13,
+          "reacquire": 12,
+          "shield": 4,
+          "edge": 4,
+          "wrap": 4,
+          "overrun": 1,
+          "recall": 1
+        },
+        "ppo_shield_reasons": {
+          "距离无效": 1,
+          "目标丢失": 3
+        },
+        "ppo_idle": 6.0,
+        "rule_idle": 0.45
+      },
+      {
+        "name": "holdout_0905",
+        "description": "留出评估轨迹（训练未见过）",
+        "delta_reward": 6.55,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 87"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "0.80 → 5.80"
+          },
+          {
+            "metric": "绕身次数",
+            "change": "0 → 2"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "动作切换次数",
+            "change": "51 → 35"
+          },
+          {
+            "metric": "累计奖励",
+            "change": "-11.51 → -4.96"
+          },
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "6.05 → 0.00"
+          }
+        ],
+        "ppo_events": {
+          "stop": 7,
+          "loss": 10,
+          "reacquire": 9,
+          "shield": 2,
+          "edge": 2,
+          "wrap": 2,
+          "recall": 1
+        },
+        "ppo_shield_reasons": {
+          "目标丢失": 2
+        },
+        "ppo_idle": 5.8,
+        "rule_idle": 0.8
+      },
+      {
+        "name": "holdout_0906",
+        "description": "留出评估轨迹（训练未见过）",
+        "delta_reward": 5.38,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 134"
+          },
+          {
+            "metric": "动作切换次数",
+            "change": "20 → 42"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "0.95 → 5.00"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "累计奖励",
+            "change": "-7.55 → -2.17"
+          },
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "5.40 → 2.60"
+          },
+          {
+            "metric": "绕身次数",
+            "change": "7 → 6"
+          }
+        ],
+        "ppo_events": {
+          "stop": 6,
+          "loss": 11,
+          "reacquire": 10,
+          "shield": 6,
+          "overrun": 1,
+          "recall": 3,
+          "edge": 2,
+          "wrap": 6
+        },
+        "ppo_shield_reasons": {
+          "目标丢失": 4,
+          "召回": 2
+        },
+        "ppo_idle": 5.0,
+        "rule_idle": 0.95
+      },
+      {
+        "name": "occlusion_return",
+        "description": "③ 遮挡后回来：穿过软障碍形成短时遮挡，再从原侧返回",
+        "delta_reward": 4.52,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 119"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "1.05 → 4.25"
+          },
+          {
+            "metric": "丢失后重获时间 (s)",
+            "change": "0.32 → 1.49"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "11.90 → 3.80"
+          },
+          {
+            "metric": "累计奖励",
+            "change": "-7.76 → -3.24"
+          },
+          {
+            "metric": "动作切换次数",
+            "change": "43 → 39"
+          }
+        ],
+        "ppo_events": {
+          "stop": 9,
+          "loss": 13,
+          "reacquire": 12,
+          "overrun": 2,
+          "shield": 4,
+          "recall": 2,
+          "wrap": 1
+        },
+        "ppo_shield_reasons": {
+          "目标丢失": 4
+        },
+        "ppo_idle": 4.25,
+        "rule_idle": 1.05
+      },
+      {
+        "name": "holdout_0904",
+        "description": "留出评估轨迹（训练未见过）",
+        "delta_reward": 3.91,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "0 → 92"
+          },
+          {
+            "metric": "动作切换次数",
+            "change": "40 → 59"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "1.35 → 5.70"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "累计奖励",
+            "change": "-6.27 → -2.35"
+          },
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "5.85 → 2.55"
+          },
+          {
+            "metric": "超绳长次数",
+            "change": "2 → 1"
+          }
+        ],
+        "ppo_events": {
+          "stop": 10,
+          "loss": 17,
+          "reacquire": 17,
+          "shield": 5,
+          "edge": 6,
+          "overrun": 1,
+          "wrap": 2
+        },
+        "ppo_shield_reasons": {
+          "目标丢失": 5
+        },
+        "ppo_idle": 5.7,
+        "rule_idle": 1.35
+      },
+      {
+        "name": "sniff_then_dash",
+        "description": "① 闻嗅后冲远：慢走→停嗅→自然再起步→突然加速跑远→回摆",
+        "delta_reward": 2.7,
+        "top_gaps": [
+          {
+            "metric": "限制层拦截次数",
+            "change": "18 → 128"
+          },
+          {
+            "metric": "舒适区内无谓移动 (s)",
+            "change": "0.30 → 3.95"
+          },
+          {
+            "metric": "绕身次数",
+            "change": "0 → 2"
+          }
+        ],
+        "improvements": [
+          {
+            "metric": "动作切换次数",
+            "change": "76 → 32"
+          },
+          {
+            "metric": "超绳长累计时长 (s)",
+            "change": "11.85 → 5.25"
+          },
+          {
+            "metric": "累计奖励",
+            "change": "-9.41 → -6.71"
+          }
+        ],
+        "ppo_events": {
+          "stop": 10,
+          "loss": 13,
+          "reacquire": 12,
+          "recall": 2,
+          "overrun": 2,
+          "shield": 7,
+          "edge": 3,
+          "wrap": 2
+        },
+        "ppo_shield_reasons": {
+          "召回": 5,
+          "距离无效": 1,
+          "目标丢失": 1
+        },
+        "ppo_idle": 3.95,
+        "rule_idle": 0.3
+      }
+    ],
+    "rule_better_episodes": 3,
+    "ppo_better_episodes": 7
+  }
+}
