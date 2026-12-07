@@ -69,3 +69,22 @@ ros2 topic echo /lowstate unitree_hg/msg/LowState --once --field tick --qos-reli
 点「冻结标注」，沿 KT 车身拖框，然后点「保存样本」。也可以勾选「空场负样本」。保存内容包括 JPEG、YOLO 标签和来源信息。每次启动生成独立场次，划分训练和测试数据时按场次留出。
 
 可在电脑上用已采集的样本回放。安装 NumPy 和 OpenCV 后运行 `python gui/server.py --replay ..`，打开 http://127.0.0.1:8765。
+
+## 用无标记 KT 录像训练识别
+
+从 G1 头部视角录近、中、远和左右横穿，补一段车接近下沿然后驶出画面。充电时也可以从接近 G1 的高度用手机横拍。每次走位单独录像，留出另一个场次验证和一条完整视频做最终预览。
+
+~~~powershell
+python gui/server.py --label-video 'D:/captures/kt-run-01.mp4' --sample-fps 2
+~~~
+
+打开 http://127.0.0.1:8765，用「下一采样帧」挑帧，冻结并圈住 KT 车身。空场勾选负样本，分不清目标的帧可跳过。标注保存在 `data/kt/video/<场次>/`，每条录像单独启动一次。下例把两次不同录像的真实场次目录交给训练和验证。
+
+~~~powershell
+$py = '.\.venv\Scripts\python.exe'
+& $py vision/kt_yolo.py prepare --train 'data/kt/video/训练场次目录名' --val 'data/kt/video/验证场次目录名' --output data/kt/dataset-v1
+.\.venv\Scripts\yolo.exe detect train 'model=runs/yolo11n.pt' 'data=data/kt/dataset-v1/data.yaml' epochs=15 imgsz=640 batch=8 device=0 workers=0 amp=False 'project=runs' 'name=kt-v1'
+& $py vision/kt_yolo.py preview --weights runs/kt-v1/weights/best.pt --video 'D:/captures/kt-demo.mp4' --output runs/kt-demo-boxes.mp4
+~~~
+
+预览输出检测框、分数、接近画面边缘的方向和无检测帧，逐帧结果写入同名 JSONL。边缘预警使用画面四周 15% 的区域。它用于复看识别与出画时机，角度和距离仍需用真机画面标定。

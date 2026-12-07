@@ -2,6 +2,7 @@
 import argparse
 from collections import OrderedDict
 from dataclasses import dataclass
+import hashlib
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import math
@@ -42,17 +43,18 @@ class Store:
         self.notes = {}
         self.session = uuid.uuid4().hex[:12]
         self.serial = 0
+        self.video = None
 
-    def put(self, source, img):
+    def put(self, source, img, key=None):
         ok, jpg = cv2.imencode('.jpg', img, [cv2.IMWRITE_JPEG_QUALITY, 88])
         if not ok:
             return
-        self.put_jpeg(source, jpg.tobytes(), img.shape[1], img.shape[0])
+        self.put_jpeg(source, jpg.tobytes(), img.shape[1], img.shape[0], key)
 
-    def put_jpeg(self, source, jpeg, width, height):
+    def put_jpeg(self, source, jpeg, width, height, key=None):
         with self.lock:
             self.serial += 1
-            frame = Frame(f'{self.session}-{self.serial}', jpeg, width, height, source, time.time())
+            frame = Frame(key or f'{self.session}-{self.serial}', jpeg, width, height, source, time.time())
             self.frames[source] = frame
             if source in ('rgb', 'usb'):
                 self.recent[frame.key] = frame
@@ -67,6 +69,7 @@ class Store:
         with self.lock:
             now = time.time()
             return dict(offline=self.offline, now=now, topics=self.topics,
+                        video=self.video.status() if self.video else None,
                         selected=self.selected, notes=self.notes.copy(),
                         channels=self.channels.copy(),
                         frames={k: dict(key=f.key, stamp=f.stamp) for k, f in self.frames.items()})
@@ -97,7 +100,8 @@ class Store:
                     raise ValueError('框超出图像')
                 label = f'0 {x+w/2:.7f} {y+h/2:.7f} {w:.7f} {h:.7f}\n'
             # Keep saved examples out of the training set until explicitly imported.
-            base = self.output / ('replay' if self.offline else 'live') / self.session
+            mode = 'video' if self.video else ('replay' if self.offline else 'live')
+            base = self.output / mode / self.session
             image = base / 'images' / (key+'.jpg')
             lab = base / 'labels' / (key+'.txt')
             meta = base / 'metadata' / (key+'.json')
@@ -110,12 +114,45 @@ class Store:
             info = dict(source=frame.source, frame_id=key, received_unix=frame.stamp,
                         replay=self.offline, width=frame.width, height=frame.height,
                         classes=['tianracer_kt'])
+            if self.video:
+                info.update(capture_group=self.video.group, video=self.video.name,
+                            frame_number=int(key.rsplit('-', 1)[1]))
             for p, data in [(lab, label.encode()), (meta, json.dumps(info).encode()),
                             (image, frame.jpeg)]:
                 temp = p.with_suffix('.tmp')
                 temp.write_bytes(data)
                 os.replace(temp, p)
             return str(image)
+
+
+class LabelVideo:
+    def __init__(self, path, sample_fps):
+        self.capture = cv2.VideoCapture(str(path))
+        self.total = int(self.capture.get(cv2.CAP_PROP_FRAME_COUNT))
+        fps = self.capture.get(cv2.CAP_PROP_FPS)
+        if not self.capture.isOpened() or self.total <= 0 or not fps > 0:
+            raise ValueError('无法读取视频，请使用普通 MP4 文件')
+        self.step = max(1, round(fps / sample_fps))
+        self.index = 0
+        self.name = path.name
+        digest = hashlib.sha256()
+        with path.open('rb') as stream:
+            for chunk in iter(lambda: stream.read(1024 * 1024), b''):
+                digest.update(chunk)
+        self.group = digest.hexdigest()
+
+    def status(self):
+        return dict(index=self.index, total=self.total, step=self.step, name=self.name)
+
+    def seek(self, store, index):
+        if type(index) is not int or not 0 <= index < self.total:
+            raise ValueError('视频帧超出范围')
+        self.capture.set(cv2.CAP_PROP_POS_FRAMES, index)
+        ok, image = self.capture.read()
+        if not ok:
+            raise ValueError(f'无法读取第 {index + 1} 帧')
+        store.put('rgb', image, key=f'{store.session}-{index}')
+        self.index = index
 
 
 def depth_view(raw_mm):
@@ -188,6 +225,11 @@ class Handler(BaseHTTPRequestHandler):
             s = self.server.store
             if self.path == '/api/pin':
                 s.pin(body['key'])
+            elif self.path == '/api/video':
+                with s.lock:
+                    if not s.video:
+                        raise ValueError('请先用 --label-video 打开视频')
+                    s.video.seek(s, body['index'])
             elif self.path == '/api/save':
                 path = s.save(body['key'], body.get('box'), body.get('negative'))
                 return self.reply(200, {'path': path})
@@ -212,7 +254,10 @@ class Handler(BaseHTTPRequestHandler):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument('--replay', type=Path, metavar='CAPTURE_FOLDER')
+    offline = p.add_mutually_exclusive_group()
+    offline.add_argument('--replay', type=Path, metavar='CAPTURE_FOLDER')
+    offline.add_argument('--label-video', type=Path, metavar='VIDEO')
+    p.add_argument('--sample-fps', type=float, default=2, help='Suggested video label frames per second')
     p.add_argument('--bind', default='127.0.0.1')
     p.add_argument('--port', type=int, default=8765)
     p.add_argument('--output', type=Path, default=HERE.parent/'data'/'kt')
@@ -221,10 +266,16 @@ def main():
     head.add_argument('--head-ssh', help='SSH login of G1 running ~/g1-rgbd-stream')
     head.add_argument('--head-sdk', action='store_true', help='Read G1 RGB from the factory DDS service')
     args = p.parse_args()
-    store = Store(bool(args.replay), args.output)
+    if not math.isfinite(args.sample_fps) or args.sample_fps <= 0:
+        p.error('--sample-fps must be positive')
+    store = Store(bool(args.replay or args.label_video), args.output)
     server = ThreadingHTTPServer((args.bind, args.port), Handler)
     server.store = store
-    if args.replay:
+    if args.label_video:
+        with store.lock:
+            store.video = LabelVideo(args.label_video, args.sample_fps)
+            store.video.seek(store, 0)
+    elif args.replay:
         replay(store, args.replay)
     else:
         from live import start
@@ -236,6 +287,8 @@ def main():
         pass
     finally:
         server.server_close()
+        if store.video:
+            store.video.capture.release()
 
 
 if __name__ == '__main__':
